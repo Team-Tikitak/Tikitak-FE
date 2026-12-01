@@ -1514,16 +1514,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor-firebase/messaging@npm:^8.3.0":
-  version: 8.3.0
-  resolution: "@capacitor-firebase/messaging@npm:8.3.0"
+"@capacitor-firebase/messaging@npm:^8.6.0":
+  version: 8.6.0
+  resolution: "@capacitor-firebase/messaging@npm:8.6.0"
   peerDependencies:
     "@capacitor/core": ">=8.0.0"
     firebase: ^12.6.0
   peerDependenciesMeta:
     firebase:
       optional: true
-  checksum: 10c0/6b17408f435299bb6ac28c0ddf61fd2937838088cfb6af721c3f733ec983fa5727dc1a45b8e6e39516644093a9392dcaa8f309d5d1ac81a2958f0846e675c66f
+  checksum: 10c0/18cf927e33dbad993c470425cc91cb8ef06054c13f802b4a1d9dc4bee5d1af105e4c4ba0269fe85f049cc43d2aad636202a2fd40189989841967ac01f3f2e71e
   languageName: node
   linkType: hard
 
@@ -1536,7 +1536,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/android@npm:^8.0.2, @capacitor/android@npm:^8.3.4":
+"@capacitor/android@npm:^8.0.2":
   version: 8.3.4
   resolution: "@capacitor/android@npm:8.3.4"
   peerDependencies:
@@ -1545,12 +1545,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/app@npm:^8.0.0, @capacitor/app@npm:^8.1.0":
+"@capacitor/android@npm:^8.6.3":
+  version: 8.6.3
+  resolution: "@capacitor/android@npm:8.6.3"
+  peerDependencies:
+    "@capacitor/core": ^8.6.0
+  checksum: 10c0/ea71544237cfbaa29a010234bbae8444ae8016055ea6674176eb11336cded64d1789e6c31bdf13c72758923b70cd349d5386e9e2594317c2d6a599ac9762a0a1
+  languageName: node
+  linkType: hard
+
+"@capacitor/app@npm:^8.0.0":
   version: 8.1.0
   resolution: "@capacitor/app@npm:8.1.0"
   peerDependencies:
     "@capacitor/core": ">=8.0.0"
   checksum: 10c0/670a5bc3f0c1706f9d09ad03873836ac9b56e1ca6c9853e283d43b4ff04c7295b30801d49f563206aadcf882245025be1ecdc12c22c7d479c636b34123e9a0d3
+  languageName: node
+  linkType: hard
+
+"@capacitor/app@npm:^8.1.2":
+  version: 8.1.2
+  resolution: "@capacitor/app@npm:8.1.2"
+  peerDependencies:
+    "@capacitor/core": ">=8.0.0"
+  checksum: 10c0/4c92a23b0ce0b4c7272d6c3cd0443ff3102309c07e7e494a86ca00984d14f9bed333f7908ae0bc184a536435b487d8e36850382ff8e60b46e29a614de4e075da
   languageName: node
   linkType: hard
 
@@ -1576,21 +1594,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/browser@npm:^8.0.3":
-  version: 8.0.3
-  resolution: "@capacitor/browser@npm:8.0.3"
+"@capacitor/browser@npm:^8.0.5":
+  version: 8.0.5
+  resolution: "@capacitor/browser@npm:8.0.5"
   peerDependencies:
     "@capacitor/core": ">=8.0.0"
-  checksum: 10c0/c4dea47e4035a54f4697f062f176285d66015812fd544c18f39b6c2f4fdfb327011c603abc6fafee6af5a1399777e5cf1e0c5c19e6e6c1a2f4af8bdaf9b5d2cf
+  checksum: 10c0/c485b0a1d1be2f792dd062874d394d4526f811569a21678fb51c5094ef1a711559e930c49a79975f4f61e919f08081cd0f193a954c6cb1321fc475ef149a76dd
   languageName: node
   linkType: hard
 
-"@capacitor/camera@npm:^8.2.0":
-  version: 8.2.0
-  resolution: "@capacitor/camera@npm:8.2.0"
+"@capacitor/camera@npm:^8.2.7":
+  version: 8.2.7
+  resolution: "@capacitor/camera@npm:8.2.7"
   peerDependencies:
     "@capacitor/core": ">=8.0.0"
-  checksum: 10c0/8f94d8abdd4c10eeefe924e5edb6fdec98fccf8fbc672b2399b00aefaa1b654a9d008efc1f775d1ae679e85421793ca947e6a9e7ad6dbed9d2b2ff8341c99eda
+  checksum: 10c0/432cd385a63a6d48e29eb312f06e2f5e0addba33bf3312214ee806ba8f42e8bdea826147cd7029b3575227f99efe705b19899210d20c52c385c0f5dabebaf0d2
   languageName: node
   linkType: hard
 
@@ -1650,12 +1668,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/core@npm:^8.0.2, @capacitor/core@npm:^8.3.4":
+"@capacitor/core@npm:^8.0.2":
   version: 8.3.4
   resolution: "@capacitor/core@npm:8.3.4"
   dependencies:
     tslib: "npm:^2.1.0"
   checksum: 10c0/12341743e5d4c532cdfe1f3a145ac0f278f9006a46cd9a31f79c9169cfce6d86b77c60082230975bf265882a84e7dce7a4d5b137a5841a5b86d1b9d230f67995
+  languageName: node
+  linkType: hard
+
+"@capacitor/core@npm:^8.6.3":
+  version: 8.6.3
+  resolution: "@capacitor/core@npm:8.6.3"
+  dependencies:
+    tslib: "npm:^2.1.0"
+  checksum: 10c0/e7e31d68b5a913d92a540728938999abd98d8a0a407259b2f20e1776815976ba83bdc33eca539601e43ec8feb27fc6b25c4b28c23cfd7637d9cd478cb3a629b4
   languageName: node
   linkType: hard
 
@@ -1668,25 +1695,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/filesystem@npm:^8.1.2":
-  version: 8.1.2
-  resolution: "@capacitor/filesystem@npm:8.1.2"
+"@capacitor/filesystem@npm:^8.1.6":
+  version: 8.1.6
+  resolution: "@capacitor/filesystem@npm:8.1.6"
   dependencies:
     "@capacitor/synapse": "npm:^1.0.4"
   peerDependencies:
     "@capacitor/core": ">=8.0.0"
-  checksum: 10c0/09e21108f9ef7d106719a4e927bab0657b004aeb7f2c894113339026c620bbe023ac48233fdfb9fd0cde07c30c84e0634e438a06466c3f19b16700682a7c3c3c
+  checksum: 10c0/0c3489c1b2fa2bc204a999b44ee36ddb1641459f7c00f90ac97f98eea231357914c94354fb1fbf815c36f10efd94a5034ade9e4d10f50b41f46529e928d3cdc0
   languageName: node
   linkType: hard
 
-"@capacitor/geolocation@npm:^8.2.0":
-  version: 8.2.0
-  resolution: "@capacitor/geolocation@npm:8.2.0"
+"@capacitor/geolocation@npm:^8.2.6":
+  version: 8.2.6
+  resolution: "@capacitor/geolocation@npm:8.2.6"
   dependencies:
     "@capacitor/synapse": "npm:^1.0.4"
   peerDependencies:
     "@capacitor/core": ">=8.0.0"
-  checksum: 10c0/3d715008cb89d763fa59dee632c71213e178c016820f9febe0b537ebb57eeb140b9148e8fc2362c609430735321936e7ec0a95788957c4cc03ace9442bd0a12d
+  checksum: 10c0/683e5cbbbbca438b46af9691c8bbfdb950501be89bfd6388cad3bcf6ffb59b00890f9ee543818f9eaa6e3282d9d21dd036bd66c0ca282391467c5b2170096a7b
   languageName: node
   linkType: hard
 
@@ -1699,7 +1726,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/ios@npm:^8.0.2, @capacitor/ios@npm:^8.3.4":
+"@capacitor/ios@npm:^8.0.2":
   version: 8.3.4
   resolution: "@capacitor/ios@npm:8.3.4"
   peerDependencies:
@@ -1708,12 +1735,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/keyboard@npm:^8.0.0, @capacitor/keyboard@npm:^8.0.3":
+"@capacitor/ios@npm:^8.6.3":
+  version: 8.6.3
+  resolution: "@capacitor/ios@npm:8.6.3"
+  peerDependencies:
+    "@capacitor/core": ^8.6.0
+  checksum: 10c0/af11c28abb92c60df651b9f4317861bc19c3d62c5f427146bb63cf276569c7617b26f3f208afb35b5ead6e9304749bd421d568aa0bac7a661477a25736e76ba2
+  languageName: node
+  linkType: hard
+
+"@capacitor/keyboard@npm:^8.0.0":
   version: 8.0.3
   resolution: "@capacitor/keyboard@npm:8.0.3"
   peerDependencies:
     "@capacitor/core": ">=8.0.0"
   checksum: 10c0/502c7ff5b88367df92ab4c0a51f04d70a6bd2b7ce03ead881035e63286282bc4abfb35d9fe55c8ebed538fe8b665e632050810e89ac6014a70fc98afaf8bbf23
+  languageName: node
+  linkType: hard
+
+"@capacitor/keyboard@npm:^8.0.6":
+  version: 8.0.6
+  resolution: "@capacitor/keyboard@npm:8.0.6"
+  peerDependencies:
+    "@capacitor/core": ">=8.0.0"
+  checksum: 10c0/00f0599f2ffe08e9fc09c0fdcd0a3d3ef27099fb91f246a2dfcc102407006f027dc640eec0d017359c6ec4b5b18ef608d35df271e9ccdde0fe1b1352b8cbdc17
   languageName: node
   linkType: hard
 
@@ -1726,30 +1771,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/share@npm:^8.0.1":
-  version: 8.0.1
-  resolution: "@capacitor/share@npm:8.0.1"
+"@capacitor/share@npm:^8.0.3":
+  version: 8.0.3
+  resolution: "@capacitor/share@npm:8.0.3"
   peerDependencies:
     "@capacitor/core": ">=8.0.0"
-  checksum: 10c0/a615b85c79bbd3bfeb5e2ee2ac119e7ba8b8184ebcaad3b019467103e4ffc24130e1c1af42910498342fb495e0e297edf72169fa801963e34883d8bd4a42e514
+  checksum: 10c0/121272723b2686b836e90ce4a3225c43248983a2afd7e3d5c22ecb9622d29578ac560719f00a2c2cacad5e7db91d3cab4bacbeac3e8e34fb8e2474a14d5f315c
   languageName: node
   linkType: hard
 
-"@capacitor/splash-screen@npm:^8.0.1":
-  version: 8.0.1
-  resolution: "@capacitor/splash-screen@npm:8.0.1"
-  peerDependencies:
-    "@capacitor/core": ">=8.0.0"
-  checksum: 10c0/57423885fa217c65f67dc610b00a48add41d5166ade0c866a707b6aa8d8ddd2216ac2e3a08c9dcc60897a10acf9bb1c8da31c6fd8b83a82b36513d6d3caef5cd
-  languageName: node
-  linkType: hard
-
-"@capacitor/status-bar@npm:^8.0.2":
+"@capacitor/splash-screen@npm:^8.0.2":
   version: 8.0.2
-  resolution: "@capacitor/status-bar@npm:8.0.2"
+  resolution: "@capacitor/splash-screen@npm:8.0.2"
   peerDependencies:
     "@capacitor/core": ">=8.0.0"
-  checksum: 10c0/2e27cf6629666b9e3078ac26e68a13d211a442b24ce64e40510ca9741666abe72c64c0be05b2645ebfcd297413a2f5238812218649e74b906d11893378a15231
+  checksum: 10c0/be89d7841bb826647ddccbc12fc289f93b171cb929769a9fbc8396886abc18b42251f0e73c2fb7d54a5a5d2d4060bceacec14ccfea83459e72fba892d8c19ea2
+  languageName: node
+  linkType: hard
+
+"@capacitor/status-bar@npm:^8.0.4":
+  version: 8.0.4
+  resolution: "@capacitor/status-bar@npm:8.0.4"
+  peerDependencies:
+    "@capacitor/core": ">=8.0.0"
+  checksum: 10c0/f3c291c00e9898b5876df07d745d8931c107a4b40bee3db66c7b564b2e58fbacebcb4c5b95813f8b64f2acdd5eea413a7072025e49051b374878a85dae4f7d89
   languageName: node
   linkType: hard
 
@@ -3973,52 +4018,60 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/query-core@npm:5.96.2":
-  version: 5.96.2
-  resolution: "@tanstack/query-core@npm:5.96.2"
-  checksum: 10c0/a856fb9f35ae994e855023d980ac32ce4a1eec5fd94afa3e360cc795f84494a950d0afbf465f726bd8186889d3c457762ec2f627c2fd84fc23f5f4e1d3491d89
+"@tanstack/query-core@npm:5.108.4":
+  version: 5.108.4
+  resolution: "@tanstack/query-core@npm:5.108.4"
+  checksum: 10c0/3ea20c613e0800b82ccee872a3946b8030156003b8cc15a9c6615b6ce1bd49e4c77935585353f7409a2168c52fc2c02f2d0b619637e77d4f0028f270fb64f17e
   languageName: node
   linkType: hard
 
-"@tanstack/query-persist-client-core@npm:5.96.2":
-  version: 5.96.2
-  resolution: "@tanstack/query-persist-client-core@npm:5.96.2"
+"@tanstack/query-persist-client-core@npm:5.108.4":
+  version: 5.108.4
+  resolution: "@tanstack/query-persist-client-core@npm:5.108.4"
   dependencies:
-    "@tanstack/query-core": "npm:5.96.2"
-  checksum: 10c0/6ee984fa83d6d34fb5ebbd328da3de9d98c5c22dfdc153193304206b001c20c27833442b0fd5458a3f9fb1c85951a9f761a91044f9f527db0bf089c6aeacb628
+    "@tanstack/query-core": "npm:5.108.4"
+  checksum: 10c0/69073c30ab32b9d9898841f6038a387efccbe2b8ca101b3e0d6a1ca7406ccb883b14fc8f845032448fb767a5920328991ae4ac82cd8a458c55a42679412f7797
   languageName: node
   linkType: hard
 
-"@tanstack/query-sync-storage-persister@npm:5.96.2":
-  version: 5.96.2
-  resolution: "@tanstack/query-sync-storage-persister@npm:5.96.2"
+"@tanstack/query-sync-storage-persister@npm:5.108.4":
+  version: 5.108.4
+  resolution: "@tanstack/query-sync-storage-persister@npm:5.108.4"
   dependencies:
-    "@tanstack/query-core": "npm:5.96.2"
-    "@tanstack/query-persist-client-core": "npm:5.96.2"
-  checksum: 10c0/cf36a0b09aefc13d689fbf0e9acb0aaa00d837ccb66bf3784b2be541bcbd718eef9890de0c8a955b710dd2e3f7896fadf0ea0d54f649c7b9ffe3e2b60986b670
+    "@tanstack/query-core": "npm:5.108.4"
+    "@tanstack/query-persist-client-core": "npm:5.108.4"
+  checksum: 10c0/aa0d944dc4839e5566e247cf7e7c9b75117325d0f5300a05b37291dfb416710a0c856ce604827f81780dfa364368a58084b6bb76273be98a52480aa553768bb1
   languageName: node
   linkType: hard
 
-"@tanstack/react-query-persist-client@npm:5.96.2":
-  version: 5.96.2
-  resolution: "@tanstack/react-query-persist-client@npm:5.96.2"
+"@tanstack/react-query-persist-client@npm:5.108.4":
+  version: 5.108.4
+  resolution: "@tanstack/react-query-persist-client@npm:5.108.4"
   dependencies:
-    "@tanstack/query-persist-client-core": "npm:5.96.2"
+    "@tanstack/query-persist-client-core": "npm:5.108.4"
   peerDependencies:
-    "@tanstack/react-query": ^5.96.2
+    "@tanstack/react-query": ^5.108.4
+    "@types/react": ^18 || ^19
     react: ^18 || ^19
-  checksum: 10c0/9e90a84dfb42c0c7b817a9cbbbbaed77a224eb9a32d829f46bef22c9ae8c2ed3df31f49a0bb75b43168b7f59a739f35004baa389eb803d2f86c8569e3438052e
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10c0/4f065c8994a035bb8a8e504a9d9215bf84448ca947ac9b09cbb5ddf1053262dae98019ce82a90b1b048ef2b3e23309290fb3de5f6a57d2469c82e73b8d854d67
   languageName: node
   linkType: hard
 
-"@tanstack/react-query@npm:5.96.2":
-  version: 5.96.2
-  resolution: "@tanstack/react-query@npm:5.96.2"
+"@tanstack/react-query@npm:5.108.4":
+  version: 5.108.4
+  resolution: "@tanstack/react-query@npm:5.108.4"
   dependencies:
-    "@tanstack/query-core": "npm:5.96.2"
+    "@tanstack/query-core": "npm:5.108.4"
   peerDependencies:
+    "@types/react": ^18 || ^19
     react: ^18 || ^19
-  checksum: 10c0/68528558fc208d921dde98ded3c140409ca55836623efb4e79ee9bd308cefe567c1e9e4cce5bebaa9a72a32e5397febb484b8b6842658b2cdff28de957c11f67
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10c0/63c2f6c4f99b0c023c26b4b851b25170c402d15001cb6d4c5821dd389a108ea7c1d7ffd91d8d833fde6d8ce011ef01a2dcd3f00a3b8a8870db4b933279a7756b
   languageName: node
   linkType: hard
 
@@ -4326,21 +4379,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react-dom@npm:^19.2.3":
-  version: 19.2.3
-  resolution: "@types/react-dom@npm:19.2.3"
+"@types/react-dom@npm:^19.3.0":
+  version: 19.3.0
+  resolution: "@types/react-dom@npm:19.3.0"
   peerDependencies:
-    "@types/react": ^19.2.0
-  checksum: 10c0/b486ebe0f4e2fb35e2e108df1d8fc0927ca5d6002d5771e8a739de11239fe62d0e207c50886185253c99eb9dedfeeb956ea7429e5ba17f6693c7acb4c02f8cd1
+    "@types/react": ^19.3.0
+  checksum: 10c0/ce0066d28b62bc6afdd17ca84756b8fbe0f6ffc0c8b1e60739abc30e81510da2edbc1007e6ab3d974d30f5a8c25bb0f7de8d7ce09736c909fe84c0f9aed0b946
   languageName: node
   linkType: hard
 
-"@types/react@npm:^19.2.14":
-  version: 19.2.14
-  resolution: "@types/react@npm:19.2.14"
+"@types/react@npm:^19.3.3":
+  version: 19.3.3
+  resolution: "@types/react@npm:19.3.3"
   dependencies:
     csstype: "npm:^3.2.2"
-  checksum: 10c0/7d25bf41b57719452d86d2ac0570b659210402707313a36ee612666bf11275a1c69824f8c3ee1fdca077ccfe15452f6da8f1224529b917050eb2d861e52b59b7
+  checksum: 10c0/b435951e715578f769df747431bcdd95e07b93238008365622b76d46e3ec76235c869d3007b2ea9063c30f05c35dc3baa2d9833bf09c3faf1e548f0e028f79ec
   languageName: node
   linkType: hard
 
@@ -4906,25 +4959,25 @@ __metadata:
     "@aparajita/capacitor-secure-storage": "npm:^8.0.1"
     "@axe-core/playwright": "npm:^4.11.3"
     "@capacitor-firebase/analytics": "npm:^8.3.0"
-    "@capacitor-firebase/messaging": "npm:^8.3.0"
+    "@capacitor-firebase/messaging": "npm:^8.6.0"
     "@capacitor/action-sheet": "npm:^8.1.1"
-    "@capacitor/android": "npm:^8.3.4"
-    "@capacitor/app": "npm:^8.1.0"
+    "@capacitor/android": "npm:^8.6.3"
+    "@capacitor/app": "npm:^8.1.2"
     "@capacitor/assets": "npm:^3.0.5"
-    "@capacitor/browser": "npm:^8.0.3"
-    "@capacitor/camera": "npm:^8.2.0"
+    "@capacitor/browser": "npm:^8.0.5"
+    "@capacitor/camera": "npm:^8.2.7"
     "@capacitor/cli": "npm:^8.3.4"
-    "@capacitor/core": "npm:^8.3.4"
+    "@capacitor/core": "npm:^8.6.3"
     "@capacitor/dialog": "npm:^8.0.1"
-    "@capacitor/filesystem": "npm:^8.1.2"
-    "@capacitor/geolocation": "npm:^8.2.0"
+    "@capacitor/filesystem": "npm:^8.1.6"
+    "@capacitor/geolocation": "npm:^8.2.6"
     "@capacitor/haptics": "npm:^8"
-    "@capacitor/ios": "npm:^8.3.4"
-    "@capacitor/keyboard": "npm:^8.0.3"
+    "@capacitor/ios": "npm:^8.6.3"
+    "@capacitor/keyboard": "npm:^8.0.6"
     "@capacitor/preferences": "npm:^8.0.0"
-    "@capacitor/share": "npm:^8.0.1"
-    "@capacitor/splash-screen": "npm:^8.0.1"
-    "@capacitor/status-bar": "npm:^8.0.2"
+    "@capacitor/share": "npm:^8.0.3"
+    "@capacitor/splash-screen": "npm:^8.0.2"
+    "@capacitor/status-bar": "npm:^8.0.4"
     "@chromatic-com/storybook": "npm:^5.1.2"
     "@eslint/js": "npm:^9.39.4"
     "@playwright/test": "npm:^1.60.0"
@@ -4937,23 +4990,23 @@ __metadata:
     "@storybook/react-vite": "npm:^10.3.6"
     "@tailwindcss/vite": "npm:^4.2.2"
     "@tanstack/eslint-plugin-query": "npm:^5.101.2"
-    "@tanstack/query-sync-storage-persister": "npm:5.96.2"
-    "@tanstack/react-query": "npm:5.96.2"
-    "@tanstack/react-query-persist-client": "npm:5.96.2"
+    "@tanstack/query-sync-storage-persister": "npm:5.108.4"
+    "@tanstack/react-query": "npm:5.108.4"
+    "@tanstack/react-query-persist-client": "npm:5.108.4"
     "@testing-library/dom": "npm:^10.4.1"
     "@testing-library/jest-dom": "npm:^6.9.1"
     "@testing-library/react": "npm:^16.3.2"
     "@types/eslint-plugin-jsx-a11y": "npm:^6"
     "@types/node": "npm:^24.12.2"
-    "@types/react": "npm:^19.2.14"
-    "@types/react-dom": "npm:^19.2.3"
+    "@types/react": "npm:^19.3.3"
+    "@types/react-dom": "npm:^19.3.0"
     "@types/subset-font": "npm:^2"
     "@types/supercluster": "npm:^7.1.3"
     "@vitejs/plugin-react": "npm:^6.0.1"
     "@vitest/coverage-v8": "npm:4.1.4"
-    axios: "npm:^1.16.0"
+    axios: "npm:^1.21.1"
     babel-plugin-react-compiler: "npm:^1.0.0"
-    capacitor-native-settings: "npm:^8.1.0"
+    capacitor-native-settings: "npm:^8.2.0"
     clsx: "npm:^2.1.1"
     eslint: "npm:^9.39.4"
     eslint-config-prettier: "npm:^10.1.8"
@@ -4974,16 +5027,16 @@ __metadata:
     prettier: "npm:3.8.1"
     prettier-plugin-tailwindcss: "npm:^0.7.2"
     qrcode.react: "npm:^4.2.0"
-    react: "npm:^19.2.4"
-    react-dom: "npm:^19.2.4"
+    react: "npm:^19.3.1"
+    react-dom: "npm:^19.3.1"
     react-router: "npm:^7.14.0"
     storybook: "npm:^10.3.6"
     style-dictionary: "npm:^5.4.0"
     subset-font: "npm:^2.5.0"
     supercluster: "npm:^8.0.1"
-    tailwind-merge: "npm:^3.5.0"
+    tailwind-merge: "npm:^3.7.1"
     tailwind-variants: "npm:^3.2.2"
-    tailwindcss: "npm:^4.2.2"
+    tailwindcss: "npm:^4.3.5"
     tsx: "npm:^4.21.0"
     typescript: "npm:~6.0.2"
     typescript-eslint: "npm:^8.58.0"
@@ -4992,7 +5045,7 @@ __metadata:
     vite-plugin-pwa: "npm:^1.3.0"
     vite-plugin-svgr: "npm:^5.2.0"
     vitest: "npm:^4.1.4"
-    zustand: "npm:^5.0.13"
+    zustand: "npm:^5.1.0"
   languageName: unknown
   linkType: soft
 
@@ -5404,15 +5457,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"axios@npm:^1.16.0":
-  version: 1.16.1
-  resolution: "axios@npm:1.16.1"
+"axios@npm:^1.21.1":
+  version: 1.21.1
+  resolution: "axios@npm:1.21.1"
   dependencies:
-    follow-redirects: "npm:^1.16.0"
-    form-data: "npm:^4.0.5"
+    follow-redirects: "npm:^1.16.2"
+    form-data: "npm:^4.0.6"
     https-proxy-agent: "npm:^5.0.1"
     proxy-from-env: "npm:^2.1.0"
-  checksum: 10c0/2f77e37e6552bbff8a772d058fb09500198e9188c6b20dc799d82dbe12a8cb506f6eed4e4e62a9ba612a35cbab496faa26d68f9bff14a53af6d15c3e136391a7
+  checksum: 10c0/8f0375ff53f1a8edfaadf6259559bb1d8b03daeeb2c4faf550752dac203508803f2430ff8cfe9bfcecbc22d2b8a9ae7a4021f3fc0307c571cbd3177dc5f127eb
   languageName: node
   linkType: hard
 
@@ -5813,12 +5866,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"capacitor-native-settings@npm:^8.1.0":
-  version: 8.1.0
-  resolution: "capacitor-native-settings@npm:8.1.0"
+"capacitor-native-settings@npm:^8.2.0":
+  version: 8.2.0
+  resolution: "capacitor-native-settings@npm:8.2.0"
   peerDependencies:
     "@capacitor/core": ">=8.0.2"
-  checksum: 10c0/19c8eeeb4a70296c3d05ebdb5ea6b047e32efe050b41b71dc5789e723c1343feef5595314b740e838348c54bd39cd2d27d485a725d5e4a1a78acb85253ab6532
+  checksum: 10c0/51218fbba4a9a187d8ffcc6fc49ecae55127d9ee3144262ba9f7ed3bbc128ec9a678d2340ed561429a43bc85c87ce1bc244a8c3e8ae700b396c1669ef0d46e52
   languageName: node
   linkType: hard
 
@@ -7680,13 +7733,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"follow-redirects@npm:^1.16.0":
-  version: 1.16.0
-  resolution: "follow-redirects@npm:1.16.0"
+"follow-redirects@npm:^1.16.2":
+  version: 1.16.3
+  resolution: "follow-redirects@npm:1.16.3"
   peerDependenciesMeta:
     debug:
       optional: true
-  checksum: 10c0/a1e2900163e6f1b4d1ed5c221b607f41decbab65534c63fe7e287e40a5d552a6496e7d9d7d976fa4ba77b4c51c11e5e9f683f10b43011ea11e442ff128d0e181
+  checksum: 10c0/0ad440d1d921ce8d7e8cbb3a2f25a15e682086209eb49a84cf2f1d5960d0f238b697d5613893f72e7deb9c915f0bc4c7924f04a0e0c5544b8b7d3b797af5121d
   languageName: node
   linkType: hard
 
@@ -7719,16 +7772,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"form-data@npm:^4.0.5":
-  version: 4.0.5
-  resolution: "form-data@npm:4.0.5"
+"form-data@npm:^4.0.6":
+  version: 4.0.6
+  resolution: "form-data@npm:4.0.6"
   dependencies:
     asynckit: "npm:^0.4.0"
     combined-stream: "npm:^1.0.8"
     es-set-tostringtag: "npm:^2.1.0"
-    hasown: "npm:^2.0.2"
-    mime-types: "npm:^2.1.12"
-  checksum: 10c0/dd6b767ee0bbd6d84039db12a0fa5a2028160ffbfaba1800695713b46ae974a5f6e08b3356c3195137f8530dcd9dfcb5d5ae1eeff53d0db1e5aad863b619ce3b
+    hasown: "npm:^2.0.4"
+    mime-types: "npm:^2.1.35"
+  checksum: 10c0/43947a77bf0ff45c6ceed789778982d47a3f3e720a74b71721174ebf3310a5f1a8be1d6b38a3ee3688e8a18a2c4273073ec0844cd37efda3eaf46d41c9c318ff
   languageName: node
   linkType: hard
 
@@ -8226,7 +8279,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hasown@npm:^2.0.3":
+"hasown@npm:^2.0.3, hasown@npm:^2.0.4":
   version: 2.0.4
   resolution: "hasown@npm:2.0.4"
   dependencies:
@@ -9657,7 +9710,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mime-types@npm:^2.1.12":
+"mime-types@npm:^2.1.35":
   version: 2.1.35
   resolution: "mime-types@npm:2.1.35"
   dependencies:
@@ -10858,7 +10911,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-dom@npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0, react-dom@npm:^19.2.4":
+"react-dom@npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0":
   version: 19.2.5
   resolution: "react-dom@npm:19.2.5"
   dependencies:
@@ -10866,6 +10919,17 @@ __metadata:
   peerDependencies:
     react: ^19.2.5
   checksum: 10c0/8067606e9f58e4c2e8cb5f09570217dbc71c4843ebcaa20ae2085912d3e3a351f17d8f7c1713313cdda7f272840c8c34ff6c860fcb840862071bceea218e0c63
+  languageName: node
+  linkType: hard
+
+"react-dom@npm:^19.3.1":
+  version: 19.3.1
+  resolution: "react-dom@npm:19.3.1"
+  dependencies:
+    scheduler: "npm:^0.28.0"
+  peerDependencies:
+    react: ^19.3.1
+  checksum: 10c0/382700916313b2ebc46acee80642f300bb8601eac6a9e7fefade5b8b30e66b05bf3aaa56a3c964589fcd578d27b486e847470c2697d879264e766661ff49fac7
   languageName: node
   linkType: hard
 
@@ -10950,10 +11014,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0, react@npm:^19.2.4":
+"react@npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0":
   version: 19.2.5
   resolution: "react@npm:19.2.5"
   checksum: 10c0/4b5f231dbef92886f602533c9ce3bde04d99f0e71dfb5d794c43e02726efaad0421c08688f75fc98a6d6e1dc017372e1af7abbfecdc86a79968f461675931a7a
+  languageName: node
+  linkType: hard
+
+"react@npm:^19.3.1":
+  version: 19.3.1
+  resolution: "react@npm:19.3.1"
+  checksum: 10c0/f0ed036d1223562c09c8347858ca712733ea6e27a30db709ee9c3f3f176d3e9e767afce735d59956addf3d030102e256bba82dea635fc1bdb0e01107e98fef10
   languageName: node
   linkType: hard
 
@@ -11521,6 +11592,13 @@ __metadata:
   version: 0.27.0
   resolution: "scheduler@npm:0.27.0"
   checksum: 10c0/4f03048cb05a3c8fddc45813052251eca00688f413a3cee236d984a161da28db28ba71bd11e7a3dd02f7af84ab28d39fb311431d3b3772fed557945beb00c452
+  languageName: node
+  linkType: hard
+
+"scheduler@npm:^0.28.0":
+  version: 0.28.0
+  resolution: "scheduler@npm:0.28.0"
+  checksum: 10c0/783c8e5ce89d41273a02ed6dc0e3d24bd60e05c9e8f7e3adfc6c82e7c69935500d90e343f1ee26d592fc7504e8a2532573c6368def3e93bfe812391fa53efaf4
   languageName: node
   linkType: hard
 
@@ -12317,10 +12395,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tailwind-merge@npm:^3.5.0":
-  version: 3.5.0
-  resolution: "tailwind-merge@npm:3.5.0"
-  checksum: 10c0/4dc588f5b5296ba3f38e1ebb41f02b6d24a8c5bb45e44b33748c118fb4b5767dd0efc464431ca3e75404056b618b5f67bec3708158baa65fed8a2fc9201e0c53
+"tailwind-merge@npm:^3.7.1":
+  version: 3.7.1
+  resolution: "tailwind-merge@npm:3.7.1"
+  checksum: 10c0/ff35907809ab2712a652fc9a9dfa89a215bb0f7a8065071cffc806076d7a143dc2ed8271be84b98d31004984b5dfdca7ec2276d121085322e55abe68b4e80ac5
   languageName: node
   linkType: hard
 
@@ -12337,10 +12415,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tailwindcss@npm:4.2.2, tailwindcss@npm:^4.2.2":
+"tailwindcss@npm:4.2.2":
   version: 4.2.2
   resolution: "tailwindcss@npm:4.2.2"
   checksum: 10c0/6eae8a125c35d504ba6c518d26ec64fba694ff4a9ab9b9cd9883050128e0b7afdf491388c472d9bed2624664c1c7d4a133d19b653151a6b52e6ce6953168a857
+  languageName: node
+  linkType: hard
+
+"tailwindcss@npm:^4.3.5":
+  version: 4.3.5
+  resolution: "tailwindcss@npm:4.3.5"
+  checksum: 10c0/a02a1759cc3aaad5d9b5da7919bc2d5570432960e0f933be752185ced814fc8a193885effd9628bc3067c81552c13293e469b8e46e5a43b148dbfc97f00b5994
   languageName: node
   linkType: hard
 
@@ -14101,9 +14186,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zustand@npm:^5.0.13":
-  version: 5.0.13
-  resolution: "zustand@npm:5.0.13"
+"zustand@npm:^5.1.0":
+  version: 5.1.0
+  resolution: "zustand@npm:5.1.0"
   peerDependencies:
     "@types/react": ">=18.0.0"
     immer: ">=9.0.6"
@@ -14118,6 +14203,6 @@ __metadata:
       optional: true
     use-sync-external-store:
       optional: true
-  checksum: 10c0/e4e76af1c324c797e3cc6ef094cb15c5884ca6713697140c2be292b2c612f5445fa21d222671b97797a4376154cac14a140f05728f0ac17b4b9e10f45e0ff29e
+  checksum: 10c0/cde7f90e7eb1b8340046aafae12e73b027cb6ef05bdc7e5bc124c6928af50eacbbdaf09ad3c50123de309d4edadbb57dade5b979c089e5a9910ccaecb78405b0
   languageName: node
   linkType: hard
