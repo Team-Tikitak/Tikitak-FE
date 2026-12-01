@@ -4982,7 +4982,7 @@ __metadata:
     subset-font: "npm:^2.5.0"
     supercluster: "npm:^8.0.1"
     tailwind-merge: "npm:^3.5.0"
-    tailwind-variants: "npm:^3.2.2"
+    tailwind-variants: "npm:^4.1.0"
     tailwindcss: "npm:^4.2.2"
     tsx: "npm:^4.21.0"
     typescript: "npm:~6.0.2"
@@ -12324,16 +12324,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tailwind-variants@npm:^3.2.2":
-  version: 3.2.2
-  resolution: "tailwind-variants@npm:3.2.2"
-  peerDependencies:
-    tailwind-merge: ">=3.0.0"
-    tailwindcss: "*"
-  peerDependenciesMeta:
-    tailwind-merge:
-      optional: true
-  checksum: 10c0/715a35b66c374f3bb234cd1e6737588cb7c0213c80a69bd62239d752d20c44377bec1d028c3ea7c28882d81384507fbae407813d348c142cb991c5a0ad063d48
+"tailwind-variants@npm:^4.1.0":
+  version: 4.1.0
+  resolution: "tailwind-variants@npm:4.1.0"
+  checksum: 10c0/1802d2244b0f37b81643ed3e5b87c2ba098b5d95dd804a8213d99d190e8b23fa09b8d48cbfa358fd2728ac1b847a230a63c655900e50bd13d2ba8443bd099e6e
   languageName: node
   linkType: hard
 
