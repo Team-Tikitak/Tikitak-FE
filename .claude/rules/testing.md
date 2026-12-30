@@ -1,3 +1,10 @@
+---
+paths:
+  - 'src/**/*.test.{ts,tsx}'
+  - 'src/setupTests.ts'
+  - 'e2e/**'
+---
+
 # 테스트 (Testing)
 
 ## 도구

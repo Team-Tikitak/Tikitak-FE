@@ -1,3 +1,10 @@
+---
+paths:
+  - 'src/shared/{api,hooks,stores}/**/*.{ts,tsx}'
+  - 'src/pages/**/*.{ts,tsx}'
+  - 'src/app/{providers,lib}/**/*.{ts,tsx}'
+---
+
 # 데이터 페칭 가이드
 
 ## 전략

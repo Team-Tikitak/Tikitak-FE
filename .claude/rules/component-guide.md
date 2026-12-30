@@ -1,3 +1,8 @@
+---
+paths:
+  - 'src/{app,pages,shared}/**/*.tsx'
+---
+
 # 컴포넌트 가이드
 
 ## 컴포넌트 구조

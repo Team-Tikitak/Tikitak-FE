@@ -1,3 +1,8 @@
+---
+paths:
+  - 'src/**'
+---
+
 # 아키텍처 (Architecture)
 
 ## FSD 간소화 (app / pages / shared)
