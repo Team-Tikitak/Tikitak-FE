@@ -1,3 +1,8 @@
+---
+paths:
+  - 'src/**/*.{ts,tsx,css}'
+---
+
 # 코드 컨벤션 (Code Convention)
 
 ## 네이밍 규칙

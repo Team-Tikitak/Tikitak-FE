@@ -6,30 +6,34 @@
 
 1. `CLAUDE.md`에서 프로젝트 개요를 읽는다.
 2. 이 문서(`.claude/README.md`)를 읽는다.
-3. 코드 변경 작업에서는 Tier 1 규칙을 로드한다.
+3. Tier 1 규칙을 확인한다. Claude Code는 시작할 때 자동으로 로드한다.
 4. Tier 2, Tier 3 규칙과 도메인 reference는 작업에 필요한 경우에만 로드한다.
 
 ## Tier 1: 기본 로드
 
-| 파일                             | 목적                                   |
-| -------------------------------- | -------------------------------------- |
-| `.claude/rules/code-style.md`    | 네이밍, 파일·폴더 컨벤션               |
-| `.claude/rules/data-fetching.md` | TanStack Query·axios·zustand 사용 전략 |
-| `.claude/rules/workflow.md`      | 기본 inspect-edit-verify 작업 흐름     |
-| `.claude/rules/verification.md`  | 검증 명령 선택 기준                    |
+| 파일                            | 목적                               |
+| ------------------------------- | ---------------------------------- |
+| `.claude/rules/workflow.md`     | 기본 inspect-edit-verify 작업 흐름 |
+| `.claude/rules/verification.md` | 검증 명령 선택 기준                |
 
-Tier 1은 코드 변경, 리뷰, 리팩터링처럼 실제 작업이 시작될 때만 로드한다. 단순 질문이나 설명 요청에서는 `CLAUDE.md`와 이 문서만으로 답한다.
+Claude Code는 `paths`가 없는 `.claude/rules/*.md`를 시작할 때 모두 로드하므로, 모든 작업에 필요한 규칙만 `paths` 없이 둔다. 자동 로드가 없는 Codex는 코드 변경, 리뷰, 리팩터링을 시작할 때 Tier 1을 직접 읽는다.
 
 ## Tier 2: 필요 시 로드
 
+- `.claude/rules/`의 Tier 2 규칙은 frontmatter의 `paths`에 맞는 파일을 Read·Write·Edit할 때 Claude Code가 자동으로 로드한다. `sed -i` 같은 셸 명령으로 수정할 때는 로드되지 않는다.
+- 새 파일을 만들거나 구조를 계획할 때, 셸 명령으로 수정할 때, Codex에서 작업할 때는 아래 표를 보고 먼저 직접 읽는다.
+- 규칙을 추가할 때 특정 파일에만 필요하면 `paths`를 넣고, 연결할 파일이 없으면 `.claude/references/`에 둔다.
+
 | 작업                             | 로드할 문서                                  |
 | -------------------------------- | -------------------------------------------- |
+| 네이밍, 파일·폴더 컨벤션         | `.claude/rules/code-style.md`                |
+| API 호출, 쿼리, 전역 상태        | `.claude/rules/data-fetching.md`             |
 | 파일 배치, import, 구조 판단     | `.claude/rules/architecture.md`              |
 | 컴포넌트 신규 작성·리팩토링      | `.claude/rules/component-guide.md`           |
 | 테스트 작성                      | `.claude/rules/testing.md`                   |
 | 성능 최적화·렌더링 이슈          | `.claude/skills/react-performance/AGENTS.md` |
 | 구조, 라이브러리, 규칙 변경 결정 | `.claude/decisions/README.md`                |
-| PR/커밋 문구 작성                | `.claude/rules/commit-convention.md`         |
+| PR/커밋 문구 작성                | `.claude/references/commit-convention.md`    |
 
 ## Tier 3: 도메인별 로드
 
