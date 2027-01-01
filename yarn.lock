@@ -4953,7 +4953,7 @@ __metadata:
     "@vitest/coverage-v8": "npm:4.1.4"
     axios: "npm:^1.16.0"
     babel-plugin-react-compiler: "npm:^1.0.0"
-    capacitor-native-settings: "npm:^8.1.0"
+    capacitor-native-settings: "npm:^9.0.0"
     clsx: "npm:^2.1.1"
     eslint: "npm:^9.39.4"
     eslint-config-prettier: "npm:^10.1.8"
@@ -5813,12 +5813,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"capacitor-native-settings@npm:^8.1.0":
-  version: 8.1.0
-  resolution: "capacitor-native-settings@npm:8.1.0"
+"capacitor-native-settings@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "capacitor-native-settings@npm:9.0.0"
   peerDependencies:
-    "@capacitor/core": ">=8.0.2"
-  checksum: 10c0/19c8eeeb4a70296c3d05ebdb5ea6b047e32efe050b41b71dc5789e723c1343feef5595314b740e838348c54bd39cd2d27d485a725d5e4a1a78acb85253ab6532
+    "@capacitor/core": ">=9.0.0"
+  checksum: 10c0/9eda974ef9ecd7a3f060e3634f3362623ee3d39a937350642d1858ce6d96304cf5ab3b0848bb226966c8792ac4d4a90acafc9f5bc881a209fb95e8cb882fc192
   languageName: node
   linkType: hard
 
