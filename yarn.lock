@@ -1514,16 +1514,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor-firebase/messaging@npm:^8.3.0":
-  version: 8.3.0
-  resolution: "@capacitor-firebase/messaging@npm:8.3.0"
+"@capacitor-firebase/messaging@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "@capacitor-firebase/messaging@npm:9.0.0"
   peerDependencies:
-    "@capacitor/core": ">=8.0.0"
-    firebase: ^12.6.0
+    "@capacitor/core": ">=9.0.0"
+    firebase: ^13.4.0
   peerDependenciesMeta:
     firebase:
       optional: true
-  checksum: 10c0/6b17408f435299bb6ac28c0ddf61fd2937838088cfb6af721c3f733ec983fa5727dc1a45b8e6e39516644093a9392dcaa8f309d5d1ac81a2958f0846e675c66f
+  checksum: 10c0/0aa4dd2b6ab560b462583b72893104cc06e5416bdecc4eebe82306f24a23b4b959a14604a873d60fab98e665db7d4fedb5dd8402cbcde402ecf481fb05b2c082
   languageName: node
   linkType: hard
 
@@ -4906,7 +4906,7 @@ __metadata:
     "@aparajita/capacitor-secure-storage": "npm:^8.0.1"
     "@axe-core/playwright": "npm:^4.11.3"
     "@capacitor-firebase/analytics": "npm:^8.3.0"
-    "@capacitor-firebase/messaging": "npm:^8.3.0"
+    "@capacitor-firebase/messaging": "npm:^9.0.0"
     "@capacitor/action-sheet": "npm:^8.1.1"
     "@capacitor/android": "npm:^8.3.4"
     "@capacitor/app": "npm:^8.1.0"
